@@ -13,17 +13,26 @@ a{color:var(--aqua)}a:hover{color:#fff}
 ul{margin:14px 0 14px 20px}li{margin-bottom:9px}h2{margin:28px 0 12px;color:#fff}
 .card{background:rgba(95,251,228,.04);border:1px solid var(--line);border-radius:16px;padding:30px}
 footer{border-top:1px solid var(--line);padding:30px 26px;text-align:center;color:var(--mute);font-size:.85rem}
+.heart-line{background:#101828;text-align:center;padding:12px 0 26px;font-size:14.5px;position:relative;z-index:2}
+.heart-line a{color:#F2F5FA;text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-weight:650}
+.heart-line a:hover{color:#fff;text-decoration:underline}
+.heart{display:inline-block;width:16px;height:16px;color:#E11D48;animation:beat 1.3s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.heart{animation:none}}
 </style><title>Thank You | Best Snorkeling Belize</title><!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSJNHFZ0DV"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VSJNHFZ0DV');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head><body>
 <div class="wrap" style="text-align:center;padding-top:110px">
 <div class="wm">Best Snorkeling <span class="b">Belize</span></div>
 <h1 style="font-size:2.5rem;margin:24px 0 16px;color:#fff">Thanks &mdash; message received!</h1>
 <p style="font-size:1.1rem;color:var(--mute);max-width:520px;margin:0 auto 8px">We&rsquo;ll be in touch soon to help you plan the perfect Belize snorkel trip, or about getting your tour business featured.</p>
-<p style="color:var(--mute)">Questions? Email <a href="mailto:info@eyetoad.com">info@eyetoad.com</a>.</p>
+<p style="color:var(--mute)">Questions? Email <a data-eml href="/contact/">us</a>.</p>
 <a href="/" class="btn">Back to the Guide</a>
 </div>
 <footer>&copy; 2026 Best Snorkeling Belize &middot; Powered by <a href="https://www.eyetoad.com" rel="nofollow">Eye To Ad Media</a></footer>
+<div class="heart-line"><a href="https://www.eyetoad.com/" target="_blank" rel="noopener nofollow"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.7 4.5c2.2 0 3.6 1.2 5.3 3.1 1.7-1.9 3.1-3.1 5.3-3.1 3.7 0 5.8 3.8 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>Need a website?</a></div>
+<script>(function(){var e=String.fromCharCode(105,110,102,111)+'@'+'eyetoad'+'.com';document.querySelectorAll('[data-eml]').forEach(function(el){el.href='mailto:'+e;el.textContent=e;});})();</script>
 </body></html>
